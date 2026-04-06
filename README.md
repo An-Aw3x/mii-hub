@@ -1,6 +1,7 @@
 # Mii Hub
 
 A full-stack application with a React (+ Vite) frontend and a Python (+ Flask) backend.
+This is a fun project about my Mii characters. Website is barebones at first but I hope to create a fully polished site at the end.
 
 ## Requirements
 
@@ -14,7 +15,7 @@ To run this application on another device, you need to have:
 Clone the repository to your new device:
 
 ```sh
-git clone <YOUR_GITHUB_REPO_URL>
+git clone https://github.com/An-Aw3x/mii-hub
 cd mii-hub
 ```
 
